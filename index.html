@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-5 mt-5">
+            <h1>
+                Student Table
+            </h1>
+
+            <button class="btn btn-dark" id="clear">
+                Clear All
+            </button>
+        </div>
+
+        <form id="form-collection">
+
+            <div class="form-floating mb-5">
+                <input type="text" class="form-control" id="Name" placeholder="">
+                <label>Name</label>
+            </div>
+
+            <div class="form-floating mb-5">
+                <input type="number" class="form-control" id="Tamil" placeholder="">
+                <label>Tamil</label>
+            </div>
+
+            <div class="form-floating mb-5">
+                <input type="number" class="form-control" id="English" placeholder="">
+                <label>English</label>
+            </div>
+
+            <div class="form-floating mb-5">
+                <input type="number" class="form-control" id="Maths" placeholder="">
+                <label>Maths</label>
+            </div>
+
+            <div class="form-floating mb-5">
+                <input type="number" class="form-control" id="Science" placeholder="">
+                <label>Science</label>
+            </div>
+
+            <div class="form-floating mb-5">
+                <input type="number" class="form-control" id="Social" placeholder="">
+                <label>Social Science</label>
+            </div>
+
+            <input type="submit" value="Submit" class="btn btn-dark mb-5">
+
+        </form>
+
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Tamil</th>
+                    <th>English</th>
+                    <th>Maths</th>
+                    <th>Science</th>
+                    <th>Social Science</th>
+                    <th>Percentage</th>
+                    <th>Clear</th> 
+                </tr>
+            </thead>
+            <tbody id="book-list">
+
+            </tbody>
+        </table>
+
+
+
+
+
+    </div>
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
